@@ -4,7 +4,7 @@
 
 Notre démonstration complète est disponible sous forme de Jupyter Notebook :
 
-👉 **[Ouvrir la démonstration interactive](https://nbviewer.org/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/project_demo.ipynb)**
+👉 **[Ouvrir la démonstration interactive](https://nbviewer.org/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)**
 
 ## Contenu du Notebook
 

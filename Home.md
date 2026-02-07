@@ -28,7 +28,7 @@
 - ✅ Documentation complète
 - ✅ Exemples d'utilisation
 ---
-## 📂 [Structure du projet](/Project_Structure)
+## 📂 [Structure du projet](Project_Structure)
 ---
 ## 📚 Documentation
 

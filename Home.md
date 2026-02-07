@@ -32,9 +32,9 @@
 ---
 ## 📚 Documentation
 
-- **[Module 1 - Moteur d'Exécution](1-Documantation-Execution_engine)** 
-- **[Module 2 - Debugger](debugger_doc)**
-- **[Module 3 - Collaboration](collaboration_doc)**
+- **[Module 1 - Moteur d'Exécution](Execution_engine)** 
+- **[Module 2 - Debugger](debugger)**
+- **[Module 3 - Collaboration](collaboration)**
 - **[Guide de contribution](CONTRIBUTING)**
 
 ---

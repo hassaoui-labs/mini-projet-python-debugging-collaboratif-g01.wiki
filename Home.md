@@ -1,7 +1,7 @@
 ## Mini-projet-python-debugging-collaboratif- Groupe 01
 
 ## 📢 [Enoncé de projet](Project_Statement)
-## 🔄 [Workflow Git](/Workflow_Git)
+## 🔄 [Workflow Git](Workflow_Git)
 
 ## 👨‍🎓 Équipe
 

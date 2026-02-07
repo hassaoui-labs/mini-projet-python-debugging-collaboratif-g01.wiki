@@ -1,7 +1,7 @@
 ## Mini-projet-python-debugging-collaboratif- Groupe 01
 
 ## 📢 [Enoncé de projet](Project_Statement)
-## 🔄 [Workflow Git](/Workflow_Git.md)
+## 🔄 [Workflow Git](/Workflow_Git)
 
 ## 👨‍🎓 Équipe
 
@@ -28,14 +28,14 @@
 - ✅ Documentation complète
 - ✅ Exemples d'utilisation
 ---
-## 📂 [Structure du projet](/Project_Structure.md)
+## 📂 [Structure du projet](/Project_Structure)
 ---
 ## 📚 Documentation
 
-- **[Module 1 - Moteur d'Exécution](docs/1-Documantation-Execution_engine.md)** 
-- **[Module 2 - Debugger](docs/debugger_doc.md)**
-- **[Module 3 - Collaboration](docs/collaboration_doc.md)**
-- **[Guide de contribution](CONTRIBUTING.md)**
+- **[Module 1 - Moteur d'Exécution](1-Documantation-Execution_engine)** 
+- **[Module 2 - Debugger](debugger_doc)**
+- **[Module 3 - Collaboration](collaboration_doc)**
+- **[Guide de contribution](CONTRIBUTING)**
 
 ---
 ## 📝 Changelog

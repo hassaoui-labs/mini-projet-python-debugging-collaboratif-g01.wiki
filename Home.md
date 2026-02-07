@@ -35,7 +35,7 @@
 - **[Module 1 - Moteur d'Exécution](Execution_engine)** 
 - **[Module 2 - Debugger](debugger)**
 - **[Module 3 - Collaboration](collaboration)**
-- **[Guide de contribution](CONTRIBUTING)**
+- **[Démonstration du Projet Python - Debugging Collaboratif](Debugging_Collaboratif)**
 
 ---
 ## 📝 Changelog

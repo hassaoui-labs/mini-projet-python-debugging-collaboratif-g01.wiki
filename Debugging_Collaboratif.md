@@ -4,7 +4,7 @@
 
 Notre démonstration complète est disponible sous forme de Jupyter Notebook :
 
-👉 ## Ouvrir la démonstration :
+## Ouvrir la démonstration 👉 :
 
 **[Google Colab (interactive)](https://colab.research.google.com/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)
 

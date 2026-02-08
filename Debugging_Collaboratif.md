@@ -6,6 +6,12 @@ Notre démonstration complète est disponible sous forme de Jupyter Notebook :
 
 👉 **[Ouvrir la démonstration interactive](https://nbviewer.org/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)**
 
+Open this notebook interactively in:
+
+*   [Binder](https://mybinder.org/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)
+*   [Google Colab](https://colab.research.google.com/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)
+*   [Jupyter nbviewer](https://nbviewer.org/github/hassaoui-labs/mini-projet-python-debugging-collaboratif-g01/blob/main/project_demo.ipynb)
+
 ## Contenu du Notebook
 
 ### 1. Module d'Exécution
